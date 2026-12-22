@@ -30,6 +30,9 @@
   --error-light: #ffebee;
   --info: #0c5460;
   --info-light: #d1ecf1;
+
+  /* Announcement banner color */
+  --announcement-bg: #4caf50;
 }
 
 * {
@@ -285,8 +288,8 @@ section h3 {
   letter-spacing: 0.3px;
   text-transform: uppercase;
   border: none;
+  color: var(--primary-text);
 }
-
 button {
   background-color: var(--primary);
   color: white;
@@ -296,6 +299,7 @@ button {
   border-radius: 4px;
   cursor: pointer;
   transition: background-color 0.2s;
+}
 }
 
 /* Tooltip styles */
@@ -663,4 +667,11 @@ footer {
 
 #logout-button:hover {
   background-color: rgba(255, 255, 255, 0.3);
+}
+.announcement-banner {
+  background-color: var(--announcement-bg);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
 }

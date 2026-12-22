@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="styles.css" />
     <link
       rel="icon"
-      type="image/svg+xml"
-      href="https://github.githubassets.com/favicons/favicon.svg"
+      type="image/png"
+      href="favicon.png"
     />
   </head>
   <body>
@@ -95,7 +95,7 @@
     </main>
 
     <footer>
-      <p>&copy; 2023 Mergington High School</p>
+      <p>&copy; <span id="current-year"></span> Mergington High School</p>
     </footer>
 
     <!-- Registration Modal -->
@@ -135,5 +135,11 @@
     </div>
 
     <script src="app.js"></script>
+    <script>
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <div class="announcement-banner">
+      📢 Activity registration is open until the end of the month. Don't lose your spot!
+    </div>
   </body>
 </html>
